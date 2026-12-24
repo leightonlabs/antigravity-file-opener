@@ -1,0 +1,18 @@
+{
+  "name": "file-opener",
+  "displayName": "File Opener / 本地文件卡片",
+  "description": "Consolidated collapsible file card at the end of Antigravity replies to open local files in your default app via one click or Ctrl/Cmd+Click, reveal in Explorer/Finder, preview in the sidebar, or copy paths.",
+  "version": "1.1.0",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "leightonlabs",
+    "url": "https://github.com/leightonlabs"
+  },
+  "homepage": "https://github.com/leightonlabs/antigravity-file-opener",
+  "repository": "https://github.com/leightonlabs/antigravity-file-opener",
+  "suggestedPrompts": [
+    "帮我列出当前项目的关键文件，并在回复末尾用本地文件卡片汇总",
+    "生成一份示例文档并用默认应用打开卡片展示",
+    "测试一下文件卡片的默认打开、折叠展开和资源管理器/访达定位功能"
+  ]
+}

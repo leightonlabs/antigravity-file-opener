@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "file-opener": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/dist/server.mjs"]
+    }
+  }
+}
